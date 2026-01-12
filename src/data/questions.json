@@ -1,0 +1,1302 @@
+[
+    {
+        "id": 1,
+        "theme": "Data Science",
+        "question": "Quel algorithme de clustering nécessite de spécifier à l'avance le nombre de clusters ?",
+        "options": [
+            "DBSCAN",
+            "K-Means",
+            "Hierarchical Clustering",
+            "Mean Shift"
+        ],
+        "correctAnswer": 1,
+        "explanation": "K-Means nécessite que l'utilisateur spécifie le paramètre 'k' (nombre de clusters) avant l'exécution."
+    },
+    {
+        "id": 2,
+        "theme": "Data Science",
+        "question": "Quelle métrique est généralement la plus appropriée pour un dataset déséquilibré ?",
+        "options": [
+            "Accuracy",
+            "F1-Score",
+            "MSE",
+            "R-squared"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le F1-Score est préférable à l'Accuracy quand les classes sont déséquilibrées."
+    },
+    {
+        "id": 3,
+        "theme": "Data Science",
+        "question": "Dans un arbre de décision, qu'est-ce que l'entropie mesure ?",
+        "options": [
+            "La profondeur de l'arbre",
+            "L'impureté ou le désordre d'un ensemble",
+            "Le nombre de feuilles",
+            "La précision du modèle"
+        ],
+        "correctAnswer": 1,
+        "explanation": "L'entropie est une mesure de l'impureté; plus elle est élevée, plus les données sont mélangées."
+    },
+    {
+        "id": 4,
+        "theme": "Data Science",
+        "question": "Quel est le but principal de la régularisation (L1, L2) ?",
+        "options": [
+            "Accélérer l'entraînement",
+            "Réduire le surapprentissage (overfitting)",
+            "Augmenter le biais",
+            "Traiter les valeurs manquantes"
+        ],
+        "correctAnswer": 1,
+        "explanation": "La régularisation ajoute une pénalité aux poids importants pour empêcher le modèle d'être trop complexe."
+    },
+    {
+        "id": 5,
+        "theme": "Data Science",
+        "question": "Quelle technique est utilisée pour réduire la dimensionnalité des données ?",
+        "options": [
+            "PCA (Principal Component Analysis)",
+            "SVM",
+            "Random Forest",
+            "Gradient Boosting"
+        ],
+        "correctAnswer": 0,
+        "explanation": "L'ACP (PCA) projette les données sur des axes orthogonaux pour réduire le nombre de variables tout en gardant un maximum de variance."
+    },
+    {
+        "id": 6,
+        "theme": "Data Science",
+        "question": "Quel type de problème le 'Gradient Descent' résout-il ?",
+        "options": [
+            "Clustering",
+            "Optimisation",
+            "Classification",
+            "Nettoyage de données"
+        ],
+        "correctAnswer": 1,
+        "explanation": "La descente de gradient est un algorithme d'optimisation utilisé pour minimiser une fonction de coût."
+    },
+    {
+        "id": 7,
+        "theme": "Data Science",
+        "question": "En Deep Learning, qu'est-ce qu'une 'époque' (epoch) ?",
+        "options": [
+            "Une étape de la backpropagation",
+            "Un passage complet de tout le dataset dans le réseau",
+            "Une couche du réseau",
+            "Le temps d'entraînement"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Une époque correspond au moment où le réseau a vu l'intégralité du dataset d'entraînement une fois."
+    },
+    {
+        "id": 8,
+        "theme": "Data Science",
+        "question": "Quelle fonction d'activation permet de gérer le problème du 'Vanishing Gradient' ?",
+        "options": [
+            "Sigmoid",
+            "Tanh",
+            "ReLU",
+            "Step Function"
+        ],
+        "correctAnswer": 2,
+        "explanation": "ReLU (Rectified Linear Unit) ne sature pas pour les valeurs positives, évitant ainsi la disparition du gradient."
+    },
+    {
+        "id": 9,
+        "theme": "Data Science",
+        "question": "Que signifie p-value < 0.05 ?",
+        "options": [
+            "Le modèle est faux",
+            "On rejette l'hypothèse nulle avec 95% de confiance",
+            "L'hypothèse nulle est vraie",
+            "Il y a 5% d'erreur dans les données"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Une p-value inférieure au seuil de signification (souvent 0.05) indique que les résultats sont statistiquement significatifs."
+    },
+    {
+        "id": 10,
+        "theme": "Data Science",
+        "question": "Quel modèle est un ensemble d'arbres de décision ?",
+        "options": [
+            "Logistic Regression",
+            "Random Forest",
+            "K-NN",
+            "Naive Bayes"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Random Forest construit une multitude d'arbres de décision et combine leurs prédictions."
+    },
+    {
+        "id": 11,
+        "theme": "Data Science",
+        "question": "Le théorème de Bayes est la base de quel algorithme ?",
+        "options": [
+            "K-Means",
+            "Naive Bayes",
+            "SVM",
+            "Linear Regression"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Naive Bayes applique le théorème de Bayes avec l'hypothèse 'naïve' d'indépendance entre les descripteurs."
+    },
+    {
+        "id": 12,
+        "theme": "Data Science",
+        "question": "Quelle technique permet d'évaluer la performance d'un modèle ?",
+        "options": [
+            "Data Augmentation",
+            "Cross-Validation",
+            "Feature Engineering",
+            "Normalization"
+        ],
+        "correctAnswer": 1,
+        "explanation": "La validation croisée permet de tester la robustesse du modèle sur différentes parties du dataset."
+    },
+    {
+        "id": 13,
+        "theme": "Data Science",
+        "question": "Dans une matrice de confusion, que représente le 'Rappel' (Recall) ?",
+        "options": [
+            "Vrais Positifs / (Vrais Positifs + Faux Positifs)",
+            "Vrais Positifs / (Vrais Positifs + Faux Négatifs)",
+            "Vrais Négatifs / Total",
+            "Précision globale"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le rappel mesure la capacité du modèle à identifier toutes les instances positives réelles."
+    },
+    {
+        "id": 14,
+        "theme": "Data Science",
+        "question": "Quelle méthode est non supervisée ?",
+        "options": [
+            "Régression Linéaire",
+            "K-Means",
+            "Random Forest",
+            "Réseau de Neurones (classique)"
+        ],
+        "correctAnswer": 1,
+        "explanation": "K-Means est un algorithme de clustering non supervisé (pas d'étiquettes cibles)."
+    },
+    {
+        "id": 15,
+        "theme": "Data Science",
+        "question": "Que fait le 'Max Pooling' dans un CNN ?",
+        "options": [
+            "Augmente la taille de l'image",
+            "Réduit la dimension spatiale en gardant la valeur max",
+            "Inverse les couleurs",
+            "Ajoute du bruit"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le Max Pooling réduit la résolution des cartes de caractéristiques en ne gardant que l'activation maximale d'une zone."
+    },
+    {
+        "id": 16,
+        "theme": "Data Science",
+        "question": "Lequel n'est PAS un type de couche de réseau de neurones ?",
+        "options": [
+            "Dense",
+            "Convolutional",
+            "Random",
+            "Recurrent"
+        ],
+        "correctAnswer": 2,
+        "explanation": "'Random' n'est pas un nom typique de couche architecturale standard (contrairement aux couches Dense, Conv, RNN)."
+    },
+    {
+        "id": 17,
+        "theme": "Data Science",
+        "question": "Le Bagging et le Boosting sont des méthodes de :",
+        "options": [
+            "Deep Learning",
+            "Ensemble Learning",
+            "Unsupervised Learning",
+            "Reinforcement Learning"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Ce sont des techniques d'assemblage (Ensemble) pour combiner plusieurs modèles faibles en un modèle fort."
+    },
+    {
+        "id": 18,
+        "theme": "Data Science",
+        "question": "Quelle est la sortie typique d'une régression ?",
+        "options": [
+            "Une classe",
+            "Une probabilité",
+            "Une valeur continue",
+            "Un cluster"
+        ],
+        "correctAnswer": 2,
+        "explanation": "La régression prédit une quantité numérique continue (ex: prix, température)."
+    },
+    {
+        "id": 19,
+        "theme": "Data Science",
+        "question": "Qu'est-ce que le biais (bias) dans le compromis biais-variance ?",
+        "options": [
+            "L'erreur due à des hypothèses trop simples",
+            "La sensibilité aux fluctuations des données",
+            "Le bruit irréductible",
+            "La précision du test"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Un biais élevé signifie que le modèle est trop simple pour capturer la structure des données (sous-apprentissage)."
+    },
+    {
+        "id": 20,
+        "theme": "Data Science",
+        "question": "Quelle librairie Python est spécialisée dans le traitement du langage naturel ?",
+        "options": [
+            "OpenCV",
+            "NLTK",
+            "Matplotlib",
+            "Flask"
+        ],
+        "correctAnswer": 1,
+        "explanation": "NLTK (Natural Language Toolkit) est une bibliothèque standard pour le NLP."
+    },
+    {
+        "id": 21,
+        "theme": "Data Science",
+        "question": "Que signifie RAG dans le contexte des LLMs ?",
+        "options": [
+            "Random Access Generation",
+            "Retrieval-Augmented Generation",
+            "Reinforcement Active Gradient",
+            "Recurrent Attention Gate"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le RAG permet d'enrichir la génération d'un LLM avec des données récupérées depuis une source externe."
+    },
+    {
+        "id": 22,
+        "theme": "Data Science",
+        "question": "Quelle métrique est sensible aux outliers ?",
+        "options": [
+            "Médiane",
+            "MAE (Mean Absolute Error)",
+            "MSE (Mean Squared Error)",
+            "Mode"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Le MSE met au carré les erreurs, ce qui pénalise fortement les grandes erreurs (outliers)."
+    },
+    {
+        "id": 23,
+        "theme": "Data Science",
+        "question": "Quel est l'objectif d'un Autoencoder ?",
+        "options": [
+            "Prédire le futur",
+            "Apprendre une représentation compressée des données",
+            "Classer des images",
+            "Faire du renforcement"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Un autoencodeur apprend à compresser les données en entrée (encodage) puis à les reconstruire (décodage)."
+    },
+    {
+        "id": 24,
+        "theme": "Data Science",
+        "question": "Qu'est-ce que le 'Grid Search' ?",
+        "options": [
+            "Une recherche sur Google",
+            "Une méthode d'optimisation d'hyperparamètres brute-force",
+            "Un algorithme de graphe",
+            "Une visualisation"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Grid Search teste toutes les combinaisons possibles d'une grille d'hyperparamètres définie."
+    },
+    {
+        "id": 25,
+        "theme": "Data Science",
+        "question": "Quelle distribution de probabilité est souvent appelée 'courbe en cloche' ?",
+        "options": [
+            "Distribution Uniforme",
+            "Distribution Normale (Gaussienne)",
+            "Distribution de Poisson",
+            "Distribution Exponentielle"
+        ],
+        "correctAnswer": 1,
+        "explanation": "La distribution normale a cette forme symétrique caractéristique en cloche."
+    },
+    {
+        "id": 30,
+        "theme": "Python",
+        "question": "Quelle méthode ajoute un élément à la fin d'une liste ?",
+        "options": [
+            ".add()",
+            ".append()",
+            ".push()",
+            ".insert()"
+        ],
+        "correctAnswer": 1,
+        "explanation": "En Python, `list.append(item)` ajoute l'élément à la fin de la liste."
+    },
+    {
+        "id": 31,
+        "theme": "Python",
+        "question": "Comment crée-t-on un dictionnaire vide ?",
+        "options": [
+            "{}",
+            "[]",
+            "()",
+            "dict.new()"
+        ],
+        "correctAnswer": 0,
+        "explanation": "`{}` ou `dict()` crée un dictionnaire vide."
+    },
+    {
+        "id": 32,
+        "theme": "Python",
+        "question": "Quel est le résultat de `3 * 'Ab'` ?",
+        "options": [
+            "AbAbAb",
+            "Ab3",
+            "Erreur",
+            "['Ab', 'Ab', 'Ab']"
+        ],
+        "correctAnswer": 0,
+        "explanation": "L'opérateur `*` sur une chaîne la répète n fois."
+    },
+    {
+        "id": 33,
+        "theme": "Python",
+        "question": "Quelle est la sortie de `print(type(1/2))` en Python 3 ?",
+        "options": [
+            "<class 'int'>",
+            "<class 'float'>",
+            "<class 'double'>",
+            "0"
+        ],
+        "correctAnswer": 1,
+        "explanation": "En Python 3, la division `/` renvoie toujours un flottant."
+    },
+    {
+        "id": 34,
+        "theme": "Python",
+        "question": "Lequel est immuable (immutable) ?",
+        "options": [
+            "List",
+            "Dictionary",
+            "Set",
+            "Tuple"
+        ],
+        "correctAnswer": 3,
+        "explanation": "Les tuples sont immuables; une fois créés, on ne peut pas modifier leurs éléments."
+    },
+    {
+        "id": 35,
+        "theme": "Python",
+        "question": "Que fait `pass` ?",
+        "options": [
+            "Arrête la boucle",
+            "Passe à l'itération suivante",
+            "Ne fait rien",
+            "Renvoie une valeur"
+        ],
+        "correctAnswer": 2,
+        "explanation": "`pass` est une instruction nulle, utilisée comme placeholder quand la syntaxe requiert une instruction."
+    },
+    {
+        "id": 36,
+        "theme": "Python",
+        "question": "Quelle librairie est utilisée pour le calcul scientifique (tableaux multidimensionnels) ?",
+        "options": [
+            "Pandas",
+            "NumPy",
+            "SciPy",
+            "Math"
+        ],
+        "correctAnswer": 1,
+        "explanation": "NumPy (Numerical Python) apporte le support des tableaux et matrices de grande taille."
+    },
+    {
+        "id": 37,
+        "theme": "Python",
+        "question": "Comment gérer les exceptions ?",
+        "options": [
+            "try / catch",
+            "try / except",
+            "do / rescue",
+            "attempt / fail"
+        ],
+        "correctAnswer": 1,
+        "explanation": "La syntaxe Python est `try: ... except: ...`."
+    },
+    {
+        "id": 38,
+        "theme": "Python",
+        "question": "Que renvoie `range(3)` converti en liste ?",
+        "options": [
+            "[1, 2, 3]",
+            "[0, 1, 2]",
+            "[0, 1, 2, 3]",
+            "[1, 2]"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`range(3)` génère 0, 1, 2 (début inclus 0, fin exclue 3)."
+    },
+    {
+        "id": 39,
+        "theme": "Python",
+        "question": "Quel mot-clé définit un générateur ?",
+        "options": [
+            "return",
+            "yield",
+            "gen",
+            "emit"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`yield` transforme une fonction en générateur, renvoyant une valeur à chaque appel de `next()` sans perdre l'état local."
+    },
+    {
+        "id": 40,
+        "theme": "Python",
+        "question": "Qu'est-ce qu'un décorateur ?",
+        "options": [
+            "Un commentaire spécial",
+            "Une fonction qui modifie une autre fonction",
+            "Une classe CSS",
+            "Une méthode de string"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Un décorateur est une fonction qui prend une fonction en entrée et renvoie une nouvelle fonction modifiée."
+    },
+    {
+        "id": 41,
+        "theme": "Python",
+        "question": "Comment lire un fichier CSV avec Pandas ?",
+        "options": [
+            "pd.read_csv()",
+            "pd.import_csv()",
+            "pd.load_csv()",
+            "pd.csv()"
+        ],
+        "correctAnswer": 0,
+        "explanation": "`read_csv` est la fonction standard de Pandas."
+    },
+    {
+        "id": 42,
+        "theme": "Python",
+        "question": "Que signifie `__init__` ?",
+        "options": [
+            "C'est une variable globale",
+            "Le constructeur d'une classe",
+            "Un import",
+            "La fin du programme"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`__init__` est la méthode spéciale appelée lors de l'instanciation d'un objet (constructeur)."
+    },
+    {
+        "id": 43,
+        "theme": "Python",
+        "question": "Quel module gère les expressions régulières ?",
+        "options": [
+            "regex",
+            "re",
+            "pyregex",
+            "reg"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le module standard est `re`."
+    },
+    {
+        "id": 44,
+        "theme": "Python",
+        "question": "Quelle est la différence entre `is` et `==` ?",
+        "options": [
+            "Aucune",
+            "`is` compare les valeurs, `==` l'identité",
+            "`is` compare l'identité (mémoire), `==` les valeurs",
+            "`is` est pour les entiers seulement"
+        ],
+        "correctAnswer": 2,
+        "explanation": "`is` vérifie si deux références pointent vers le même objet en mémoire."
+    },
+    {
+        "id": 45,
+        "theme": "Python",
+        "question": "Comment inverser une liste `L` en place ?",
+        "options": [
+            "L.reverse()",
+            "L[::-1]",
+            "reversed(L)",
+            "invert(L)"
+        ],
+        "correctAnswer": 0,
+        "explanation": "`L.reverse()` modifie la liste en place. `L[::-1]` crée une copie inversée."
+    },
+    {
+        "id": 46,
+        "theme": "Python",
+        "question": "Quel est le type de `{'a', 'b', 'c'}` ?",
+        "options": [
+            "Dict",
+            "List",
+            "Set",
+            "Tuple"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Les accolades sans clés:valeurs définissent un Set (ensemble)."
+    },
+    {
+        "id": 47,
+        "theme": "Python",
+        "question": "Quelle méthode de chaîne supprime les espaces au début et à la fin ?",
+        "options": [
+            "trim()",
+            "strip()",
+            "clean()",
+            "remove()"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`.strip()` retire les espaces blancs aux extrémités."
+    },
+    {
+        "id": 48,
+        "theme": "Python",
+        "question": "En POO, comment appelle-t-on une classe qui hérite d'une autre ?",
+        "options": [
+            "Classe mère",
+            "Classe enfant (ou dérivée)",
+            "Classe abstraite",
+            "Instance"
+        ],
+        "correctAnswer": 1,
+        "explanation": "On parle de classe enfant, dérivée ou sous-classe."
+    },
+    {
+        "id": 49,
+        "theme": "Python",
+        "question": "Comment installer un paquet externe ?",
+        "options": [
+            "python install",
+            "pip install",
+            "npm install",
+            "apt-get install"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`pip` est le gestionnaire de paquets standard pour Python."
+    },
+    {
+        "id": 50,
+        "theme": "Python",
+        "question": "Quel est le résultat de `[1, 2] + [3, 4]` ?",
+        "options": [
+            "[1, 2, 3, 4]",
+            "10",
+            "Error",
+            "[[1, 2], [3, 4]]"
+        ],
+        "correctAnswer": 0,
+        "explanation": "L'opérateur `+` concatène les listes."
+    },
+    {
+        "id": 51,
+        "theme": "Python",
+        "question": "Quelle fonction permet d'obtenir la longueur d'une liste ?",
+        "options": [
+            "size(L)",
+            "length(L)",
+            "len(L)",
+            "L.count()"
+        ],
+        "correctAnswer": 2,
+        "explanation": "`len()` est la fonction built-in pour obtenir la longueur."
+    },
+    {
+        "id": 52,
+        "theme": "Python",
+        "question": "Comment commenter une seule ligne en Python ?",
+        "options": [
+            "//",
+            "/* */",
+            "#",
+            "--"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Le dièse `#` est utilisé pour les commentaires."
+    },
+    {
+        "id": 53,
+        "theme": "Python",
+        "question": "Quel mot-clé est utilisé pour créer une variable globale dans une fonction ?",
+        "options": [
+            "public",
+            "global",
+            "extern",
+            "var"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`global` permet de modifier une variable définie hors de la portée de la fonction."
+    },
+    {
+        "id": 54,
+        "theme": "Python",
+        "question": "Quelle est la valeur de `bool([])` ?",
+        "options": [
+            "True",
+            "False",
+            "None",
+            "Error"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Une liste vide est évaluée comme Fausse (Falsy) en Python."
+    },
+    {
+        "id": 60,
+        "theme": "Data Engineering",
+        "question": "Que signifie ACID dans les bases de données ?",
+        "options": [
+            "Atomicity, Consistency, Isolation, Durability",
+            "Association, Class, ID, Data",
+            "Auto, Cloud, Integration, Dev",
+            "Aucun des choix"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Les propriétés ACID garantissent la fiabilité des transactions base de données."
+    },
+    {
+        "id": 61,
+        "theme": "Data Engineering",
+        "question": "Quel outil est un orchestrateur de workflows de données ?",
+        "options": [
+            "Apache Airflow",
+            "Docker",
+            "Hadoop",
+            "Pandas"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Airflow permet de programmer et surveiller des workflows (DAGs)."
+    },
+    {
+        "id": 62,
+        "theme": "Data Engineering",
+        "question": "Quelle est la principale caractéristique d'une base de données NoSQL ?",
+        "options": [
+            "Elle utilise toujours SQL",
+            "Elle n'a pas de schéma rigide (Schema-less)",
+            "Elle ne stocke que du texte",
+            "Elle est plus lente"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Les bases NoSQL (ex: MongoDB) permettent des schémas flexibles."
+    },
+    {
+        "id": 63,
+        "theme": "Data Engineering",
+        "question": "Dans le théorème CAP, que signifient les lettres ?",
+        "options": [
+            "Consistency, Availability, Partition tolerance",
+            "Cloud, API, Platform",
+            "Capacity, Availability, Performance",
+            "Compute, Access, Process"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Le théorème CAP stipule qu'un système distribué ne peut garantir que deux des trois propriétés."
+    },
+    {
+        "id": 64,
+        "theme": "Data Engineering",
+        "question": "Qu'est-ce qu'un Data Lake ?",
+        "options": [
+            "Une base de données relationnelle structurée",
+            "Un dépôt central stockant des données brutes (non structurées/structurées)",
+            "Un fichier Excel géant",
+            "Un cache mémoire"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Un Data Lake stocke une grande quantité de données natives brutes."
+    },
+    {
+        "id": 65,
+        "theme": "Data Engineering",
+        "question": "Quelle commande SQL récupère les données uniques ?",
+        "options": [
+            "SELECT UNIQUE",
+            "SELECT DISTINCT",
+            "SELECT DIFFERENT",
+            "SELECT ONE"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`DISTINCT` élimine les doublons dans les résultats."
+    },
+    {
+        "id": 66,
+        "theme": "Data Engineering",
+        "question": "Quel format de fichier est colonnaire et optimisé pour le Big Data ?",
+        "options": [
+            "CSV",
+            "JSON",
+            "Parquet",
+            "TXT"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Apache Parquet est un format de stockage colonnaire très efficace pour l'analyse."
+    },
+    {
+        "id": 67,
+        "theme": "Data Engineering",
+        "question": "Que fait la clause `HAVING` en SQL ?",
+        "options": [
+            "Filtre les lignes avant agrégation",
+            "Filtre les groupes après agrégation",
+            "Trie les résultats",
+            "Joint deux tables"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`WHERE` filtre avant le `GROUP BY`, `HAVING` filtre après."
+    },
+    {
+        "id": 68,
+        "theme": "Data Engineering",
+        "question": "Qu'est-ce que MapReduce ?",
+        "options": [
+            "Un modèle de programmation pour le traitement distribué",
+            "Un outil de visualisation",
+            "Un type de base de données",
+            "Un langage de script"
+        ],
+        "correctAnswer": 0,
+        "explanation": "MapReduce divise les tâches en étapes Map (filtrage/tri) et Reduce (agrégation) sur un cluster."
+    },
+    {
+        "id": 69,
+        "theme": "Data Engineering",
+        "question": "Quelle est la différence entre OLTP et OLAP ?",
+        "options": [
+            "Aucune",
+            "OLTP = Transactionnel, OLAP = Analytique",
+            "OLTP = Analytique, OLAP = Transactionnel",
+            "OLTP est pour le web seulement"
+        ],
+        "correctAnswer": 1,
+        "explanation": "OLTP gère les transactions courantes (rapides), OLAP gère l'analyse de données historiques (complexe)."
+    },
+    {
+        "id": 70,
+        "theme": "Data Engineering",
+        "question": "Qu'est-ce que Kafka ?",
+        "options": [
+            "Une base de données",
+            "Une plateforme de streaming d'événements",
+            "Un IDE",
+            "Un serveur web"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Apache Kafka est utilisé pour les pipelines de données en temps réel et le streaming."
+    },
+    {
+        "id": 71,
+        "theme": "Data Engineering",
+        "question": "Quel type de jointure SQL renvoie toutes les lignes de la table de gauche ?",
+        "options": [
+            "INNER JOIN",
+            "RIGHT JOIN",
+            "LEFT JOIN",
+            "FULL JOIN"
+        ],
+        "correctAnswer": 2,
+        "explanation": "LEFT JOIN garde toutes les lignes de la table de gauche, même sans correspondance à droite."
+    },
+    {
+        "id": 72,
+        "theme": "Data Engineering",
+        "question": "Qu'est-ce que la 'Normalisation' en bases de données ?",
+        "options": [
+            "Mettre les textes en majuscules",
+            "Organiser les données pour réduire la redondance",
+            "Calculer la moyenne",
+            "Supprimer les tables"
+        ],
+        "correctAnswer": 1,
+        "explanation": "La normalisation vise à structurer la BDD pour éviter les duplications et anomalies."
+    },
+    {
+        "id": 73,
+        "theme": "Data Engineering",
+        "question": "Quel service AWS est un Data Warehouse ?",
+        "options": [
+            "S3",
+            "EC2",
+            "Redshift",
+            "Lambda"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Amazon Redshift est une solution d'entrepôt de données (Data Warehouse)."
+    },
+    {
+        "id": 74,
+        "theme": "Data Engineering",
+        "question": "Lequel est un conteneurisation tool ?",
+        "options": [
+            "Kubernetes",
+            "Docker",
+            "Jenkins",
+            "Git"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Docker permet de créer des conteneurs légers pour les applications."
+    },
+    {
+        "id": 75,
+        "theme": "Data Engineering",
+        "question": "Que signifie 'Sharding' ?",
+        "options": [
+            "Copier les données",
+            "Partitionner une base de données horizontalement sur plusieurs serveurs",
+            "Crypter les données",
+            "Supprimer les index"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le Sharding distribue les données pour améliorer la scalabilité."
+    },
+    {
+        "id": 76,
+        "theme": "Data Engineering",
+        "question": "Quel est le rôle de Terraform ?",
+        "options": [
+            "Infrastructure as Code (IaC)",
+            "CI/CD",
+            "Monitoring",
+            "Version Control"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Terraform permet de définir et provisionner l'infrastructure via du code."
+    },
+    {
+        "id": 77,
+        "theme": "Data Engineering",
+        "question": "Une 'Primary Key' doit être :",
+        "options": [
+            "Nulle",
+            "Unique et non nulle",
+            "Dupliquée",
+            "Un texte long"
+        ],
+        "correctAnswer": 1,
+        "explanation": "La clé primaire identifie de manière unique chaque enregistrement."
+    },
+    {
+        "id": 78,
+        "theme": "Data Engineering",
+        "question": "Qu'est-ce que Spark RDD ?",
+        "options": [
+            "Resilient Distributed Dataset",
+            "Relational Data Database",
+            "Rapid Data Distribution",
+            "Realtime Data Definition"
+        ],
+        "correctAnswer": 0,
+        "explanation": "RDD est la structure de données fondamentale de Spark, immuable et distribuée."
+    },
+    {
+        "id": 79,
+        "theme": "Data Engineering",
+        "question": "Quel langage est principalement utilisé pour écrire des procédures stockées ?",
+        "options": [
+            "HTML",
+            "PL/SQL (ou T-SQL)",
+            "CSS",
+            "JSON"
+        ],
+        "correctAnswer": 1,
+        "explanation": "PL/SQL (Oracle) ou T-SQL (Microsoft) étendent SQL pour la programmation procédurale."
+    },
+    {
+        "id": 80,
+        "theme": "Data Engineering",
+        "question": "Que signifie 'Snowflake Schema' ?",
+        "options": [
+            "Une base de données en hiver",
+            "Un modèle de données plus normalisé qu'un schéma en étoile",
+            "Une erreur SQL",
+            "Un type de clé"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le schéma en flocon normalise les tables de dimensions, économisant de l'espace mais complexifiant les requêtes."
+    },
+    {
+        "id": 81,
+        "theme": "Data Engineering",
+        "question": "Quel outil est utilisé pour le 'Data Catalog' ?",
+        "options": [
+            "Apache Atlas",
+            "Notepad",
+            "Gmail",
+            "Vim"
+        ],
+        "correctAnswer": 0,
+        "explanation": "Apache Atlas est un outil de gouvernance et de métadonnées pour gérer les catalogues de données."
+    },
+    {
+        "id": 82,
+        "theme": "Data Engineering",
+        "question": "Qu'est-ce que CDC (Change Data Capture) ?",
+        "options": [
+            "Customer Data Center",
+            "Identifier et capturer les changements dans une source de données",
+            "Create Delete Create",
+            "Code Data Control"
+        ],
+        "correctAnswer": 1,
+        "explanation": "CDC permet de répliquer les changements d'une BDD source vers une cible en temps réel."
+    },
+    {
+        "id": 83,
+        "theme": "Data Engineering",
+        "question": "Quelle est la différence entre un Lac de Données et un Entrepôt de Données ?",
+        "options": [
+            "Lac = Données structurées, Entrepôt = Données brutes",
+            "Lac = Données brutes, Entrepôt = Données structurées/traitées",
+            "Aucune différence",
+            "Le Lac est plus petit"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le Data Lake stocke tout (raw), le Warehouse stocke des données nettoyées et structurées pour l'analyse."
+    },
+    {
+        "id": 84,
+        "theme": "Data Engineering",
+        "question": "Qu'est-ce qu'une vue matérialisée ?",
+        "options": [
+            "Une vue virtuelle",
+            "Une table physique qui stocke le résultat d'une requête",
+            "Une erreur",
+            "Un index"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Contrairement à une vue standard, une vue matérialisée stocke les données physiquement pour des accès plus rapides."
+    },
+    {
+        "id": 90,
+        "theme": "React",
+        "question": "Qu'est-ce que JSX ?",
+        "options": [
+            "Une base de données",
+            "Une extension de syntaxe pour JavaScript (XML-like)",
+            "Un framework CSS",
+            "Un serveur Node"
+        ],
+        "correctAnswer": 1,
+        "explanation": "JSX permet d'écrire une structure de type HTML dans du code JavaScript."
+    },
+    {
+        "id": 91,
+        "theme": "React",
+        "question": "Quel Hook est utilisé pour férer l'état local ?",
+        "options": [
+            "useEffect",
+            "useState",
+            "useContext",
+            "useReducer"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`useState` déclare une variable d'état dans un composant fonctionnel."
+    },
+    {
+        "id": 92,
+        "theme": "React",
+        "question": "Quand `useEffect` s'exécute-t-il par défaut ?",
+        "options": [
+            "Uniquement au montage",
+            "Après chaque rendu",
+            "Avant le rendu",
+            "Jamais"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Par défaut, `useEffect` s'exécute après le premier rendu et après chaque mise à jour."
+    },
+    {
+        "id": 93,
+        "theme": "React",
+        "question": "Comment passer des données d'un parent à un enfant ?",
+        "options": [
+            "Via State",
+            "Via Props",
+            "Via HTML",
+            "Via CSS"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Les Props (propriétés) sont le mécanisme standard pour passer des données vers le bas."
+    },
+    {
+        "id": 94,
+        "theme": "React",
+        "question": "Qu'est-ce que le Virtual DOM ?",
+        "options": [
+            "Un navigateur virtuel",
+            "Une copie légère du DOM en mémoire",
+            "Un serveur",
+            "Une base de données"
+        ],
+        "correctAnswer": 1,
+        "explanation": "React utilise le Virtual DOM pour optimiser les mises à jour en ne changeant que ce qui est nécessaire dans le vrai DOM."
+    },
+    {
+        "id": 95,
+        "theme": "React",
+        "question": "Quelle méthode est utilisée pour optimiser les performances en évitant des rendus inutiles ?",
+        "options": [
+            "React.memo",
+            "React.render",
+            "React.dom",
+            "React.fast"
+        ],
+        "correctAnswer": 0,
+        "explanation": "`React.memo` est un HOC qui mémoïse le résultat d'un composant."
+    },
+    {
+        "id": 96,
+        "theme": "React",
+        "question": "Quel hook remplace `componentDidMount` et `componentDidUpdate` ?",
+        "options": [
+            "useState",
+            "useLayoutEffect",
+            "useEffect",
+            "useCallback"
+        ],
+        "correctAnswer": 2,
+        "explanation": "`useEffect` combine les capacités des méthodes de cycle de vie des classes."
+    },
+    {
+        "id": 97,
+        "theme": "React",
+        "question": "Comment accéder à une référence DOM directe ?",
+        "options": [
+            "useRef",
+            "useDom",
+            "getElement",
+            "ref()"
+        ],
+        "correctAnswer": 0,
+        "explanation": "`useRef` renvoie un objet mutable dont la propriété `.current` peut contenir un élément DOM."
+    },
+    {
+        "id": 98,
+        "theme": "React",
+        "question": "Que signifie SPA ?",
+        "options": [
+            "Single Page Application",
+            "Simple Page App",
+            "Server Page Access",
+            "State Prop Access"
+        ],
+        "correctAnswer": 0,
+        "explanation": "React permet de construire des SPA où le contenu change dynamiquement sans rechargement complet."
+    },
+    {
+        "id": 99,
+        "theme": "React",
+        "question": "Quel est le deuxième argument de `useEffect` ?",
+        "options": [
+            "Le callback",
+            "Le tableau de dépendances",
+            "L'objet style",
+            "Le state initial"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Le tableau de dépendances contrôle quand l'effet doit être ré-exécuté."
+    },
+    {
+        "id": 100,
+        "theme": "React",
+        "question": "Comment créer un contexte ?",
+        "options": [
+            "React.createContext()",
+            "React.context()",
+            "new Context()",
+            "useContext()"
+        ],
+        "correctAnswer": 0,
+        "explanation": "`createContext` crée un objet Contexte pour partager des données globalement."
+    },
+    {
+        "id": 101,
+        "theme": "React",
+        "question": "Quelle règle est VRAIE pour les Hooks ?",
+        "options": [
+            "On peut les appeler dans des boucles",
+            "On doit les appeler uniquement au niveau supérieur (top level)",
+            "On peut les appeler dans des classes",
+            "Ils sont optionnels"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Les Hooks ne doivent jamais être appelés dans des boucles, conditions ou fonctions imbriquées."
+    },
+    {
+        "id": 102,
+        "theme": "React",
+        "question": "Quel package gère le routage dans React ?",
+        "options": [
+            "react-router-dom",
+            "react-route",
+            "router-js",
+            "react-navigation"
+        ],
+        "correctAnswer": 0,
+        "explanation": "`react-router-dom` est la librairie standard pour le routage web."
+    },
+    {
+        "id": 103,
+        "theme": "React",
+        "question": "Que renvoie `useState(0)` ?",
+        "options": [
+            "0",
+            "Une fonction",
+            "Un tableau [valeur, fonction]",
+            "Un objet {val: 0}"
+        ],
+        "correctAnswer": 2,
+        "explanation": "Il renvoie une paire : la valeur actuelle de l'état et une fonction pour la modifier."
+    },
+    {
+        "id": 104,
+        "theme": "React",
+        "question": "Qu'est-ce qu'un composant contrôlé (Controlled Component) ?",
+        "options": [
+            "Un composant géré par le DOM",
+            "Un formulaire dont la valeur est contrôlée par le state React",
+            "Un composant avec des droits admin",
+            "Un composant testé"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Dans un composant contrôlé, les données du formulaire sont gérées par l'état du composant React."
+    },
+    {
+        "id": 105,
+        "theme": "React",
+        "question": "Quelle est la clé (key) dans une liste ?",
+        "options": [
+            "Un mot de passe",
+            "Un identifiant unique stable pour aider React à identifier les items",
+            "L'index du tableau (toujours)",
+            "Optionnel"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Les clés aident React à identifier quels éléments ont changé, été ajoutés ou supprimés."
+    },
+    {
+        "id": 106,
+        "theme": "React",
+        "question": "Quel hook est utilisé pour mémoriser une fonction callback ?",
+        "options": [
+            "useMemo",
+            "useCallback",
+            "useFunction",
+            "useEffect"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`useCallback` renvoie une version mémoïsée de la fonction de rappel."
+    },
+    {
+        "id": 107,
+        "theme": "React",
+        "question": "Comment empêcher le comportement par défaut d'un formulaire ?",
+        "options": [
+            "e.stop()",
+            "e.preventDefault()",
+            "return false",
+            "e.block()"
+        ],
+        "correctAnswer": 1,
+        "explanation": "`e.preventDefault()` empêche le rechargement de la page lors de la soumission."
+    },
+    {
+        "id": 108,
+        "theme": "React",
+        "question": "Qu'est-ce que Redux ?",
+        "options": [
+            "Une base de données",
+            "Un gestionnaire d'état global (State Container)",
+            "Un compilateur",
+            "Un éditeur de code"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Redux est une bibliothèque populaire pour gérer l'état global et prévisible des applications."
+    },
+    {
+        "id": 109,
+        "theme": "React",
+        "question": "Qu'est-ce que 'Props Drilling' ?",
+        "options": [
+            "Un outil de build",
+            "Passer des données à travers plusieurs niveaux de composants inutiles",
+            "Une méthode de test",
+            "Une erreur de compilation"
+        ],
+        "correctAnswer": 1,
+        "explanation": "C'est le processus consistant à faire passer des props de parent à enfant sur plusieurs niveaux pour atteindre un composant profond."
+    },
+    {
+        "id": 110,
+        "theme": "React",
+        "question": "Qu'est-ce que `useMemo` ?",
+        "options": [
+            "Pour mémoriser un résultat de calcul coûteux",
+            "Pour mémoriser un composant",
+            "Pour mémoriser une fonction",
+            "Pour mémoriser le state"
+        ],
+        "correctAnswer": 0,
+        "explanation": "`useMemo` ne recalcule la valeur que si les dépendances changent."
+    },
+    {
+        "id": 111,
+        "theme": "React",
+        "question": "Qu'est-ce que `ReactDOM.createPortal` ?",
+        "options": [
+            "Un moyen de téléporter des données",
+            "Rendre un enfant dans un noeud DOM qui existe en dehors de la hiérarchie du composant parent",
+            "Une animation",
+            "Un outil de test"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Les portails permettent de rendre des composants (comme des modales) hors de la structure DOM normale."
+    },
+    {
+        "id": 112,
+        "theme": "React",
+        "question": "Qu'est-ce que `Fragment` ou `<>` ?",
+        "options": [
+            "Une erreur de syntaxe",
+            "Un élément pour regrouper des enfants sans ajouter de nœud DOM supplémentaire",
+            "Un commentaire",
+            "Une classe"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Les Fragments permettent de retourner plusieurs éléments sans ajouter de `<div>` inutile."
+    },
+    {
+        "id": 113,
+        "theme": "React",
+        "question": "Qu'est-ce que 'Lifting State Up' ?",
+        "options": [
+            "Supprimer le state",
+            "Déplacer le state vers le parent commun le plus proche pour le partager",
+            "Utiliser Redux",
+            "Utiliser le Context"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Faire remonter l'état permet à plusieurs composants enfants de partager et d'afficher les mêmes données."
+    },
+    {
+        "id": 114,
+        "theme": "React",
+        "question": "Quel est l'avantage des composants fonctionnels par rapport aux classes (avant les Hooks) ?",
+        "options": [
+            "Ils ont un state",
+            "Ils sont plus simples et lisibles (fonctions pures)",
+            "Ils sont plus lents",
+            "Aucun"
+        ],
+        "correctAnswer": 1,
+        "explanation": "Ils étaient initialement utilisés pour les composants de présentation simples. Avec les Hooks, ils sont devenus la norme."
+    }
+]
